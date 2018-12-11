@@ -23,7 +23,8 @@ return msg;`
 5. add the "Telegram sender" node and configure it with the same toke as the "Telegram receiver"
 6. link "Telegram receiver" with "function" node and the "function" node with "Telegram sender"
 7. Test the end-to-end telegram conversation
-<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.04.03.png" width="350">
+<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.04.03.png" width="500">
+
 Note: If you don't pass the correct chatId you will not receive the answer to your message on telegram!
 
 ## Step 4 - Watson Assistant integration
