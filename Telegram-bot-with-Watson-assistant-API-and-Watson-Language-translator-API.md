@@ -24,3 +24,4 @@ return msg;`
 6. link "Telegram receiver" with "function" node and the "function" node with "Telegram sender"
 7. Test the end-to-end telegram conversation
 ![](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.04.03.png)
+Note: If you don't pass the correct chatId you will not receive the answer to your message on telegram!
