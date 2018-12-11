@@ -25,3 +25,10 @@ return msg;`
 7. Test the end-to-end telegram conversation
 ![](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.04.03.png)
 Note: If you don't pass the correct chatId you will not receive the answer to your message on telegram!
+
+## Step 4 - Watson Assistant integration
+We are developing a simple bot application based on the IBM Watson Assistant API:
+1. Create a Watson assistant instance from IBM Cloud catalog (https://console.bluemix.net/)
+2. Once you have created it, launch the Watson Assistant tool, browse to the "Skill" tab and import the skill json [file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/skill-E1---Telegram-bot-with-Watson-assistant-API-and-Watson-Language-translator-API.json)
+3. Open the skill just uploaded and browse to Dialog you would see the following simple dialog tree:
+<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.44.51.png" width="350">
