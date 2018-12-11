@@ -58,3 +58,9 @@ Now we can develop the case `action`=`traduci`:
 4. See the node-red flow to check the function code useful in order to connect language translator and telegram. You need also to add a "reset" routine in order to free the context variable after the action execution.
 5. Test the simplest dialog path (traduci - source - destination)
 <img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2015.42.15.png" width="600">
+
+## Step 5 - Watson Language translator integration: identify option
+Now we want to understand from the dialog source/destination parameters. We can do this using the "identify" feature of the Watson Language translator API.
+1. Add the "language identify" node and configure it as you've already done with the "language translator" node.
+2. See the node-red flow to check the function code useful in order to connect language identify to what has already developed till now.
+3. Test the dialog path (traduci in inglese? - testo da tradurre)
