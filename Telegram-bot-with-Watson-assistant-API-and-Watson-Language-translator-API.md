@@ -33,3 +33,18 @@ We are developing a simple bot application based on the IBM Watson Assistant API
 2. Once you have created it, launch the Watson Assistant tool, browse to the "Skill" tab and import the skill json [file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/skill-E1---Telegram-bot-with-Watson-assistant-API-and-Watson-Language-translator-API.json)
 3. Open the skill just uploaded and browse to Dialog you would see the following simple dialog tree:
 <img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.44.51.png" width="350">
+
+4. This dialog works with the following context variables:
+* `source`: set from which language translate;
+* `destination`: set to which language translate;
+* `action`: set the action to do. We have `identifica` (we developed a simple algorithm to understand from the dialog how to set `source` and `destination` language) or `traduci` (from the conversation we gather both `source` and `destination` so we can directly translate).
+
+5. Add a "function" node and copy/paste the following code: `msg.chatId = msg.payload.chatId;
+msg.payload = msg.payload.content;
+return msg;`. We need this set-up for the assistant node and meanwhile we don't want to loose the chatId.
+
+6. Add the "assistant" node (if you don't have installed the "assistant" node please install the "node-red-node-watson" package)
+
+7. From the "Manage" tab of the IBM Cloud Watson assistant panel copy both URL and API-key and paste them inside the correct fields of the "assistant" node. You have also to copy the Workspace ID (Skill ID) that you want to use. Just browse to Skill tab inside the Watson Assistant tool and select from the skill's menu "View API Details".
+
+8. Finally you have to set-up a switch node to manage the context variable and a function node to prepare the answer for telegram.
