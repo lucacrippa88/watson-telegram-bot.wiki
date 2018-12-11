@@ -49,3 +49,12 @@ return msg;`. We need this set-up for the assistant node and meanwhile we don't 
 
 8. Finally you have to set-up a switch node to manage the context variable and a function node to prepare the answer for telegram. You can also add a couple of debug node in order to test the dialog.
 <img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2015.25.59.png" width="600">
+
+## Step 5 - Watson Language translator integration
+Now we can develop the case `action`=`traduci`:
+1. Create a Watson Language translator instance from IBM Cloud catalog (https://console.bluemix.net/)
+2. Add the "language translator" node (if you don't have installed the "assistant" node please install the "node-red-node-watson" package)
+3. From the "Manage" tab of the IBM Cloud Language translator panel copy both URL and API-key and paste them inside the correct fields of the "assistant" node. You have also to copy the Workspace ID (Skill ID) that you want to use. Just browse to Skill tab inside the Watson Assistant tool and select from the skill's menu "View API Details".
+4. See the node-red flow to check the function code useful in order to connect language translator and telegram. You need also to add a "reset" routine in order to free the context variable after the action execution.
+5. Test the simplest dialog path (traduci - source - destination)
+<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2015.42.15.png" width="600">
