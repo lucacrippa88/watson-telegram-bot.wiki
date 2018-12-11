@@ -47,4 +47,5 @@ return msg;`. We need this set-up for the assistant node and meanwhile we don't 
 
 7. From the "Manage" tab of the IBM Cloud Watson assistant panel copy both URL and API-key and paste them inside the correct fields of the "assistant" node. You have also to copy the Workspace ID (Skill ID) that you want to use. Just browse to Skill tab inside the Watson Assistant tool and select from the skill's menu "View API Details".
 
-8. Finally you have to set-up a switch node to manage the context variable and a function node to prepare the answer for telegram.
+8. Finally you have to set-up a switch node to manage the context variable and a function node to prepare the answer for telegram. You can also add a couple of debug node in order to test the dialog.
+<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2015.25.59.png" width="600">
