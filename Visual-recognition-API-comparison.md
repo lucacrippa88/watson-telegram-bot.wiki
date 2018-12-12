@@ -13,4 +13,4 @@ This web app is composed by one web page (`/VisualRec`) that can have two aspect
 
 Webpage change is managed through `imageurl` variable.
 
-https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE2/Screen%20Shot%202018-12-12%20at%2016.39.03.png
+<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE2/Screen%20Shot%202018-12-12%20at%2016.39.03.png" width="600">
