@@ -5,6 +5,8 @@ n this exercise we will explore some basic IBM Watson Assistant capabilities and
 * Understand some basic concept behind IBM Watson Assistant
 * Integrate two features of IBM Watson Language translator API (translate and language identify)
 
+You can use this bot right now, try to search in telegram WatsonExperiments bot and enjoy it!
+
 ## Step 1 - Set-up a bot Telegram in node-red
 1. Search @BotFather on Telegram search bar, type /start and follow the instruction provided. Type /newbot and enter the name of the bot (it must end with "bot")
 2. Then, save the token string to use it later in Node-RED
