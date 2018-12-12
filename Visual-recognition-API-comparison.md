@@ -5,6 +5,8 @@ At the end of this exercise you will be able to:
 2. Call the visual recognition services through API calls in node-red
 3. Build a basic web app to compare different visual recognition services
 
+You can try it [here](https://nodered-experiments.eu-gb.mybluemix.net/VisualRec)
+
 <img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE2/Screen%20Shot%202018-12-12%20at%2017.29.04.png" width="600">
 
 ## Step 1 - Create a basic web app with node-red
