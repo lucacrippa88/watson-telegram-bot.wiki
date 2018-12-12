@@ -5,4 +5,10 @@ At the end of this exercise you will be able to:
 2. Call the visual recognition services through API calls in node-red
 3. Build a basic web app to compare different visual recognition services
 
-## Step 1 - Create 
+## Step 1 - Create a basic web app with node-red
+Import in node-red the partial solution (just the basic web app structure)
+This web app is composed by one web page (`/VisualRec`) that can have two aspects:
+* Get Image URL
+* Visual Recognition Report
+
+Webpage change is managed by `imageurl` variable
