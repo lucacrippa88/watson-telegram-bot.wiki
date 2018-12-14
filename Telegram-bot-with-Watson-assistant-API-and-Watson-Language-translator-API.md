@@ -1,5 +1,5 @@
 ## Overview
-n this exercise we will explore some basic IBM Watson Assistant capabilities and how we can integrate a bot with telegram. At the end of this exercise you will be able to:
+In this exercise we will explore some basic IBM Watson Assistant capabilities and how we can integrate a bot with telegram. At the end of this exercise you will be able to:
 * Set-up a bot Telegram in node-red
 * Integrate Watson Assistant in node-red
 * Understand some basic concept behind IBM Watson Assistant
