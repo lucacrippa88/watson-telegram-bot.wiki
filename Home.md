@@ -11,6 +11,8 @@ REMEMBER: most of the exercises need personal credentials to cloud resources, so
 Open your node-red instance and import this [JSON file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/nodered-snapshot/experiment_snapshot) from clipboard. If you don't know how to do it please see this [video](https://www.youtube.com/watch?v=_uN--N7YE24).
 Inside some exercises you will find additional code for specific code component. You can easily import those codes with the same procedure as mentioned above.
 
+Now you are ready to enjoy all the experiments we have developed!
+
 ## Index of experiments
 1. [Telegram bot with Watson assistant API and Watson Language translator API](https://github.com/lucacrippa88/watson-telegram-bot/wiki/Telegram-bot-with-Watson-assistant-API-and-Watson-Language-translator-API)
 2. [Visual recognition API comparison](https://github.com/lucacrippa88/watson-telegram-bot/wiki/Visual-recognition-API-comparison)
