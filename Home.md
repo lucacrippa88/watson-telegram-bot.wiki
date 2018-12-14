@@ -1,5 +1,5 @@
 # How to node-red
-## Main links
+## Start from here
 ### Current Node-Red production instance
 If you are part of the developer team you can access to [this](https://nodered-experiments.eu-gb.mybluemix.net) instance on IBM Cloud. On this instance you can find the latest version of all the exercises (some of them are still running...I hope ;-)).
 If you are not in the developer team don't be sad, you can have your own node-red instance. 
