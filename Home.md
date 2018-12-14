@@ -2,7 +2,7 @@
 ## Main links
 ### Current Node-Red production instance
 https://nodered-experiments.eu-gb.mybluemix.net
-### Last version of all solutions
+### Latest version of all solutions
 Open your node-red instance and import this [JSON file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/nodered-snapshot/experiment_snapshot) from clipboard.
 ## Index of experiments
 1. [Telegram bot with Watson assistant API and Watson Language translator API](https://github.com/lucacrippa88/watson-telegram-bot/wiki/Telegram-bot-with-Watson-assistant-API-and-Watson-Language-translator-API)
