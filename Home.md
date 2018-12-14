@@ -1,9 +1,12 @@
 # How to node-red
 ## Main links
 ### Current Node-Red production instance
-If you are part of the developer team you can access to [this](https://nodered-experiments.eu-gb.mybluemix.net) instance on IBM Cloud.
-If you are not you should have your own node-red instance. 
-See this [video](https://nodered.org/docs/getting-started/) in order to learn how to deliver your own node-red instance.
+If you are part of the developer team you can access to [this](https://nodered-experiments.eu-gb.mybluemix.net) instance on IBM Cloud. On this instance you can find the latest version of all the exercises (some of them are still running...I hope ;-)).
+If you are not in the developer team don't be sad, you can have your own node-red instance. 
+See this [video](https://nodered.org/docs/getting-started/) in order to learn how to deliver your own node-red instance, then import the latest versione of all the solutions.
+
+REMEMBER: most of the exercises need personal credentials to cloud resources, so you should first check if you already have these resources or not. Read the guide of the relative exercise to learn which cloud resources you need.
+
 ### Latest version of all solutions
 Open your node-red instance and import this [JSON file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/nodered-snapshot/experiment_snapshot) from clipboard. If you don't know how to do it please see this [video](https://www.youtube.com/watch?v=_uN--N7YE24).
 ## Index of experiments
