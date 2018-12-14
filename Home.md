@@ -1,8 +1,7 @@
 # How to node-red
 ## Main links
 ### Current Node-Red production instance
-If you are part of the developer team you can access to this production instance
-https://nodered-experiments.eu-gb.mybluemix.net
+If you are part of the developer team you can access to [this](https://nodered-experiments.eu-gb.mybluemix.net) instance on IBM Cloud.
 If you are not you should have your own node-red instance. 
 See this [video](https://nodered.org/docs/getting-started/) in order to learn how to deliver your own node-red instance.
 ### Latest version of all solutions
