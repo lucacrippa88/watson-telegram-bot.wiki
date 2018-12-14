@@ -1,7 +1,10 @@
 # How to node-red
 ## Main links
 ### Current Node-Red production instance
+If you are part of the developer team you can access to this production instance
 https://nodered-experiments.eu-gb.mybluemix.net
+If you are not you should have your own node-red instance. 
+See this [video](https://nodered.org/docs/getting-started/) in order to learn how to deliver your own node-red instance.
 ### Latest version of all solutions
 Open your node-red instance and import this [JSON file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/nodered-snapshot/experiment_snapshot) from clipboard. If you don't know how to do it please see this [video](https://www.youtube.com/watch?v=_uN--N7YE24).
 ## Index of experiments
