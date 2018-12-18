@@ -8,7 +8,7 @@ The aim is to build a simple chatbot able to:
 1. take pizza orders
 2. save the order in a DB
 3. read current orders
-4. delete all orders done
+4. delete all orders that has been submitted
 5. if asked tell the menu
 
 Based on these requirements the dialog works with the following context variables:
