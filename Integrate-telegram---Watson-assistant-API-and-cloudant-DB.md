@@ -11,9 +11,12 @@ The aim is to build a simple chatbot able to:
 4. delete all orders that has been submitted
 5. describe the menu
 
-Based on these requirements the dialog works with the following context variables:
-1. `skip`; straight answer from chatbot
-2. `readDB`; read DB items
+Based on these requirements and taking into account that we want to interact with a DB (we will see later what kind of DB), the dialog works with the following context variables:
+1. `action`;
+* read, I just want to read something from the DB;
+* write, I want to write something in the DB (new/change/delete);
+* otherwise, I don't want call the DB
+2. `what`;temp_order
 3. `writeDB`; write/delete DB items
 
 [WORK IN PROGRESS]
