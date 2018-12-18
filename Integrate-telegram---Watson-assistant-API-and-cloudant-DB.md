@@ -9,7 +9,7 @@ The aim is to build a simple chatbot able to:
 2. save the order in a DB
 3. read current orders
 4. delete all orders that has been submitted
-5. if asked tell the menu
+5. describe the menu
 
 Based on these requirements the dialog works with the following context variables:
 1. `skip`; straight answer from chatbot
