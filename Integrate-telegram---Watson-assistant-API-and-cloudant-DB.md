@@ -12,11 +12,17 @@ The aim is to build a simple chatbot able to:
 5. describe the menu
 
 Based on these requirements and taking into account that we want to interact with a DB (we will see later what kind of DB), the dialog works with the following context variables:
-1. `action`;
+`action`;
 * read, I just want to read something from the DB;
 * write, I want to write something in the DB (new/change/delete);
-* otherwise, I don't want call the DB
-2. `what`;temp_order
-3. `writeDB`; write/delete DB items
+* otherwise, I don't want call the DB;
+`what`;
+* temp_order, I want to manage the temporary order (order status before submit)
+* final_order, I want to manage the final order (order status after submit)
+* menu, I want to manage the menu
+* delete_temp_order, flag to delete all the temporary orders;
+* delete_final_order, flat to delete all the final orders.
+
+
 
 [WORK IN PROGRESS]
