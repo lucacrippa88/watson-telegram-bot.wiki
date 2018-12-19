@@ -20,3 +20,4 @@ Now you are ready to enjoy all the experiments we have developed!
 4. [Manage IoT devices](https://github.com/lucacrippa88/watson-telegram-bot/wiki/Manage-IoT-devices)
 5. [Integrate telegram / Watson visual recognition API and text to speech API](https://github.com/lucacrippa88/watson-telegram-bot/wiki/Integrate-telegram---Watson-visual-recognition-API-and-text-to-speech-API)
 6. [Integrate telegram / Watson assistant API and test to speech API](https://github.com/lucacrippa88/watson-telegram-bot/wiki/Integrate-telegram---Watson-assistant-API-and-test-to-speech-API)
+7. [TJBot interacting with human using Telegram](https://github.com/lucacrippa88/watson-telegram-bot/wiki/TJBot-interacting-with-human-using-Telegram)
