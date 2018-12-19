@@ -80,3 +80,5 @@ You can test just the dialog by implementing [this](https://github.com/lucacripp
 [WORK IN PROGRESS]
 ## Final solution
 [Here](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE3/soluzione_finale.json) you can find the final solution for this exercise and the [JSON file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE3/skill-E3---Integrate-telegram-_-Watson-assistant-API-and-cloudant-DB.json) to create Watsona Assistant skill.
+
+<img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE3/Screen%20Shot%202018-12-19%20at%2011.52.26.png" width="750">
