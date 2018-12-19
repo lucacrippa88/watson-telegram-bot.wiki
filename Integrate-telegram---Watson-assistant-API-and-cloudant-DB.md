@@ -62,3 +62,21 @@ You can test just the dialog by implementing [this](https://github.com/lucacripp
 ## Step 3 - Work with and integrate cloudantDB
 
 [WORK IN PROGRESS]
+
+## Step 4 - How to build the DB call
+### Read menu
+[WORK IN PROGRESS]
+### Read temp_order
+[WORK IN PROGRESS]
+### Read final_order
+[WORK IN PROGRESS]
+### Write temp_order
+[WORK IN PROGRESS]
+### Write final_order
+[WORK IN PROGRESS]
+### Delete all final_order
+[WORK IN PROGRESS]
+### Delete temp_order
+[WORK IN PROGRESS]
+## Final solution
+[Here](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE3/soluzione_finale.json) you can find the final solution for this exercise and the [JSON file](https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE3/skill-E3---Integrate-telegram-_-Watson-assistant-API-and-cloudant-DB.json) to create Watsona Assistant skill.
