@@ -9,6 +9,7 @@ You can use this bot right now, try to search in telegram WatsonExperiments bot 
 Please be careful, is not multi-tenant chatbot.
 
 ## Step 1 - Set-up a bot Telegram in node-red
+0. Download and install on you smartphone Telegram
 1. Search @BotFather on Telegram search bar, type /start and follow the instruction provided. Type /newbot and enter the name of the bot (it must end with "bot")
 2. Then, save the token string to use it later in Node-RED
 3. You can also see this tutorial [video](https://www.youtube.com/watch?v=XVvU7QGdQP8)
