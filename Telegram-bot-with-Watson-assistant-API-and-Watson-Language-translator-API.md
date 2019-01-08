@@ -16,14 +16,14 @@ Please be careful, is not multi-tenant chatbot.
 4. Install telegram node-red module. From "manage palette" inside node-red dashboard search and install "node-red-contrib-telegrambot" (If it is your first time using "manage palette" please see this [video](https://www.youtube.com/watch?v=Wlwe5Xry5cA))
 5. add the "Telegram receiver" node
 6. add the bot created by inserting the name and the token received from @BotFather by clicking on the pencil icon
-7. add debug node a link it with the first output of the "Telegram receiver" node
+7. add debug node and link it with the first output of the "Telegram receiver" node
 8. add a function node and copy/paste the following code:
 `msg.payload = {
     chatId : msg.payload.chatId,
     type : "message",
     content : "You said: "+msg.payload.content};
 return msg;`
-9. add the "Telegram sender" node and configure it with the same toke as the "Telegram receiver"
+9. add the "Telegram sender" node and configure it with the same token as the "Telegram receiver"
 10. link "Telegram receiver" with "function" node and the "function" node with "Telegram sender"
 11. Test the end-to-end telegram conversation
 <img src="https://github.com/lucacrippa88/watson-telegram-bot/blob/master/img/wikiE1/Screen%20Shot%202018-12-11%20at%2014.04.03.png" width="500">
